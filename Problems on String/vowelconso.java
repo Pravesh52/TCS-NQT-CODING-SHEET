@@ -6,12 +6,16 @@ public class vowelconso {
         str=str.toLowerCase();
         int vowel=0;
         int conso=0;
+        int spacecount=0;
 
         for(int i=0;i<str.length();i++){
             char ch=str.charAt(i);
             if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'){
                 vowel++;
-            }else{
+            }else if(ch==' '){
+                spacecount++;
+            }
+            else{
                 conso++;
             }
         }
